@@ -6,6 +6,8 @@
 2. Double-cliquez sur le fichier OVA de la machine virtuelle que vous souhaitez importer.
 3. À la fin de l'importation, dans le fenêtre principale de VirtualBox, double-cliquez sur le nom de la machine virtuelle.
 
+Consultez [Démarrer une VM](Démarrer-une-VM) pour plus d'information sur le démarrage d'une machine virtuelle.
+
 ## Méthode 2
 
 1. Démarrez VirtualBox.
