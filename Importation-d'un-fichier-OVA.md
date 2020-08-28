@@ -1,4 +1,4 @@
-# Importation d'un fichier OVA
+# Instructions pour l'importation d'un fichier OVA
 
 ## Méthode 1
 
@@ -10,6 +10,11 @@
 
 1. Démarrez VirtualBox.
 2. Pour importer une machine virtuelle, allez dans le menu Fichier et cliquez sur : Importer un appareil virtuel.
+![Importer un appareil virtuel](https://github.com/EBSI-umontreal/SCI6144/blob/main/images/vb_importation_etape_01.png)
 3. Sélectionnez le fichier OVA de la machine virtuelle que vous souhaitez importer.
+![Sélectionnez le fichier OVA](https://github.com/EBSI-umontreal/SCI6144/blob/main/images/vb_importation_etape_02b.png)
 4. Cliquez sur le bouton `Suivant`.
-5. Les paramètres de l'appareil virtuel apparaîtront à l'écran. Cliquez sur le bouton `Importer`. La fenêtre principale de VirtualBox apparaîtra lorsque l'importation sera terminée.
+5. Les paramètres de l'appareil virtuel apparaîtront à l'écran. Cliquez sur le bouton `Importer`.
+![Aperçu des paramètres de la VM](https://github.com/EBSI-umontreal/SCI6144/blob/main/images/vb_importation_etape_03.png)
+6. La fenêtre principale de VirtualBox apparaîtra lorsque l'importation sera terminée.
+![L'importation est terminée](https://github.com/EBSI-umontreal/SCI6144/blob/main/images/vb_importation_etape_04.png)
