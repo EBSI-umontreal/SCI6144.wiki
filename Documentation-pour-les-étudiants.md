@@ -3,4 +3,4 @@
 La documentation suivante est optimisée pour une utilisation dans les laboratoires d'informatique documentaire de l'EBSI.
 
 * [Instructions pour importer un fichier OVA](Importation-d'un-fichier-OVA)
-* [Instructions pour démarrer une machine virtuelle](Demarrer-une-VM)
+* [Instructions pour démarrer une machine virtuelle](Démarrer-une-VM)
