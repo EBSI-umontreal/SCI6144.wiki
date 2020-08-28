@@ -18,3 +18,5 @@
 ![Aperçu des paramètres de la VM](https://github.com/EBSI-umontreal/SCI6144/blob/main/images/vb_importation_etape_03.png)
 6. La fenêtre principale de VirtualBox apparaîtra lorsque l'importation sera terminée.
 ![L'importation est terminée](https://github.com/EBSI-umontreal/SCI6144/blob/main/images/vb_importation_etape_04.png)
+
+Consultez [Démarrer une VM](Démarrer-une-VM) pour plus d'information sur le démarrage d'une machine virtuelle.
