@@ -4,3 +4,4 @@ La documentation suivante est optimisée pour une utilisation dans les laboratoi
 
 * [Instructions pour importer un fichier OVA](Importation-d'un-fichier-OVA)
 * [Instructions pour démarrer une machine virtuelle](Démarrer-une-VM)
+* [Documentation pour la configuration initiale des logiciels](Configuration-initiale-des-logiciels)
