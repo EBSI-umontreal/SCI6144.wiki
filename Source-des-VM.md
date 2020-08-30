@@ -1,5 +1,3 @@
-## Sources des VM
-
 * Accesstomemory
   * Documentation pour une installation avec Vagrant : [https://www.accesstomemory.org/fr/docs/2.6/dev-manual/env/vagrant/#dev-env-vagrant](https://www.accesstomemory.org/fr/docs/2.6/dev-manual/env/vagrant/#dev-env-vagrant) (en)
 * Alfresco
