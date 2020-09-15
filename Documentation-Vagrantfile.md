@@ -6,6 +6,26 @@ Documentation pour le contenu des fichiers `Vagrantfile`.
 
 Pour faciliter la prise en main des logiciels nous uniformisons le maximum de paramètres de configuration.
 
+## Chois du système d'exploitation
+
+Les VM utilisent toutes la « box » ubuntu-20.04 de Bento.
+
+`config.vm.box = "bento/ubuntu-20.04"` 
+
+## Nommage des VM
+
+Nommer les VM selon la convention suivante `SIGLE-Nom du logiciel` avec le paramètre suivant :
+
+`config.vm.provider "virtualbox" do |v|
+   v.name = "SIGLE-Nom du logiciel"
+ end`
+
+Exemple pour le logiciel Odoo : 
+
+`config.vm.provider "virtualbox" do |v|
+   v.name = "SCI6144-Odoo"
+ end`
+
 ## Réseau
 
 La redirection de port est configurée pour utiliser l'adresse IP `127.0.0.1`.
