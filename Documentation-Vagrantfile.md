@@ -26,6 +26,12 @@ Exemple pour le logiciel Odoo :
    v.name = "SCI6144-Odoo"
  end`
 
+## Partage de fichiers
+
+Il faut désactiver le partage de fichiers par défaut de Vagrant.
+
+`config.vm.synced_folder ".", "/vagrant", disabled: true`
+
 ## Réseau
 
 La redirection de port est configurée pour utiliser l'adresse IP `127.0.0.1`.
