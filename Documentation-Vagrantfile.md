@@ -32,6 +32,12 @@ Il faut désactiver le partage de fichiers par défaut de Vagrant.
 
 `config.vm.synced_folder ".", "/vagrant", disabled: true`
 
+Dans certains cas, il est utile de copier des fichiers de l'hôte vers la VM au moment de la création de celle-ci.
+
+`config.vm.provision "file", source: "C:/vm/vtiger/sources/", destination: "/tmp/"`
+
+**Attention : ce répertoire et les fichiers qu'il contient ne seront pas synchronisé lors des démarrage subséquent.**
+
 ## Réseau
 
 La redirection de port est configurée pour utiliser l'adresse IP `127.0.0.1`.
