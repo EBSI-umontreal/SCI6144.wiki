@@ -14,3 +14,7 @@
   * Démarrez la seconde ma chine virtuelle.
 
 La seconde machine virtuelle sera accessible à l'URL "127.0.0.1:port hôte", exemple : 127.0.0.1:8080 .
+
+## Avertissement
+
+N'oubliez pas que les machines virtuelles utilisent les ressources de l'ordinateur hôte. Les machines virtuelles du cours SCI6144 utilisent 4 Go de RAM sur les 12 Go disponibles sur les ordinateurs des laboratoires d'informatique documentaire. Lorsque vous lancez deux machines virtuelles en même temps, vous utilisez 8 Go sur les 12 Go disponibles. Il se peut que les logiciels répondent plus lentement.
