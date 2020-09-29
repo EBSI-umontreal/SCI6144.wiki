@@ -2,7 +2,7 @@
 
 ## Étapes
 1. Démarrez VirtualBox.
-2. Démarrez la première machine virtuelle en suivant les [instructions](../D%C3%A9marrer-une-VM).
+2. Démarrez la première machine virtuelle en suivant les [instructions](https://github.com/EBSI-umontreal/SCI6144/wiki/D%C3%A9marrer-une-VM).
 3. Sélectionnez la deuxième machine virtuelle que vous souhaitez démarrer, puis changer le port hôte de celle-ci : 
   * Ouvrez la configuration réseau avec la séquence de touches Ctrl-S ou en cliquant sur le bouton Configuration ;
   * Puis sélectionnez Réseau dans le menu de gauche ;
