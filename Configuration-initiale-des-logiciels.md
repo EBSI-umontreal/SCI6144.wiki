@@ -11,7 +11,9 @@
 * Elasticsearch :  À venir
 * Koha : [Documentation d'installation](https://wiki.koha-community.org/wiki/Koha_on_ubuntu_-_packages) (en)
 * Nuxeo : [Documentation](https://doc.nuxeo.com/nxdoc/installing-the-nuxeo-platform-on-linux/) (en)
-* Odoo : [Documentation d'installation](https://www.odoo.com/documentation/13.0/setup/install.html#prepare) (en)
+* Odoo : 
+  * [Documentation d'installation](https://www.odoo.com/documentation/13.0/setup/install.html#prepare) (en)
+  * [Documentation pour les utilisateurs](https://www.odoo.com/documentation/user/13.0/fr/) (fr)
 * OpenKM : [Documentation d'installation](https://docs.openkm.com/kcenter/view/okm-6.3-com/installation.html) (en)
 * Rocket.chat : [Documentation](https://docs.rocket.chat/) (en)
 * SubjectPlus : [Documentation](http://www.subjectsplus.com/) (en)
