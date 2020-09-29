@@ -8,7 +8,7 @@
   * Puis sélectionnez Réseau dans le menu de gauche ;
   * Cliquez sur Avancé, puis sur Redirection de ports, vous aurez la fenêtre suivante ;
 ![Modifier le port hôte](https://github.com/EBSI-umontreal/SCI6144/blob/main/images/modifier_port_hote.png)
-  * Remplacer le « 80 » du port hôte par un autre, comme « 8080 ».
+  * Remplacer le « 80 » (apache2) du port hôte par un autre, comme « 8080 ».
   * Cliquez sur « OK »
   * Cliquez de nouveau sur « OK ».
   * Démarrez la seconde ma chine virtuelle.
