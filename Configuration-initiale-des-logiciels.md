@@ -16,4 +16,5 @@
 * Rocket.chat : [Documentation](https://docs.rocket.chat/) (en)
 * SubjectPlus : [Documentation](http://www.subjectsplus.com/) (en)
 * Tematres : [Documentation](https://r020.com.ar/tematres/demo/index.php?setLang=en) (en)
+* vtiger CRM : [Documentation](https://community.vtiger.com/help/) (en)
 * Wikipedia : [Documentation d'installation](https://www.mediawiki.org/wiki/Manual:Installation_guide) (en)
