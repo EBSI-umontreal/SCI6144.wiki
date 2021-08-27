@@ -27,7 +27,7 @@
   * Documentation pour une installation avec Vagrant : [https://docs.rocket.chat/installation/automation-tools/vagrant](https://docs.rocket.chat/installation/automation-tools/vagrant) (en)
 * [SubjectPlus](http://www.subjectsplus.com/) (en)
 * [Tematres](https://www.vocabularyserver.com/) (en)
-  * Documentation d'installation
+  * Documentation d'installation : [https://vocabularyserver.com/wiki/index.php?title=Install_TemaTres] (en)
   * Démo officielle : [https://r020.com.ar/tematres/demo/index.php?setLang=en](https://r020.com.ar/tematres/demo/index.php?setLang=en) (en)
 * Wikipedia
   * Documentation pour une installation avec Vagrant : [https://www.mediawiki.org/wiki/MediaWiki-Vagrant](https://www.mediawiki.org/wiki/MediaWiki-Vagrant) (en)
