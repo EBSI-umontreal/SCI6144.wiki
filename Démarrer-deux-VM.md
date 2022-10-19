@@ -11,7 +11,7 @@
   * Remplacer le « 80 » (apache2) du port hôte par un autre, comme « 8080 ».
   * Cliquez sur « OK »
   * Cliquez de nouveau sur « OK ».
-  * Démarrez la seconde ma chine virtuelle.
+  * Démarrez la seconde machine virtuelle.
 
 La seconde machine virtuelle sera accessible à l'URL "127.0.0.1:port hôte", exemple : 127.0.0.1:8080 .
 
